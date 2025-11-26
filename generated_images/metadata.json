@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2025-11-26T21:10:55.483662",
+    "original_prompt": "A futuristic cyberpunk city at night",
+    "enhanced_prompt": "A futuristic cyberpunk city at night, highly detailed, professional photography, 8K resolution, realistic lighting, sharp focus",
+    "negative_prompt": "blurry, low quality, distorted, ugly, bad anatomy, bad proportions, duplicate, watermark, signature, text",
+    "parameters": {
+      "num_images": 1,
+      "num_steps": 30,
+      "guidance_scale": 7.5,
+      "seed": -1,
+      "style_preset": "Photorealistic",
+      "generation_time": 1123.578262,
+      "device": "cuda"
+    },
+    "filenames": [
+      "img_20251126_211055_717aa281_1.png"
+    ]
+  },
+  {
+    "timestamp": "2025-11-26T21:46:20.838703",
+    "original_prompt": "A serene mountain lake at sunrise, mist over water, pine trees in foreground, \nsnow-capped peaks in background, golden hour lighting, professional landscape \nphotography, highly detailed, 8K",
+    "enhanced_prompt": "A serene mountain lake at sunrise, mist over water, pine trees in foreground, \nsnow-capped peaks in background, golden hour lighting, professional landscape \nphotography, highly detailed, 8K, beautiful artwork, digital art, trending on artstation, highly detailed, artistic style",
+    "negative_prompt": "blurry, low quality, distorted, ugly, bad anatomy, bad proportions, duplicate, watermark, signature, text",
+    "parameters": {
+      "num_images": 1,
+      "num_steps": 30,
+      "guidance_scale": 7.5,
+      "seed": -1,
+      "style_preset": "Artistic",
+      "generation_time": 1172.530995,
+      "device": "cuda"
+    },
+    "filenames": [
+      "img_20251126_214620_ebb3b2fc_1.png"
+    ]
+  }
+]
